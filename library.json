@@ -29,22 +29,7 @@
       "src/*",
       "examples/*"
     ]
-  },
-  "dependencies": [
-    {
-      "owner": "lennarthennigs",
-      "name": "Button2",
-      "version": "2.3.2"
-    },
-    {
-      "owner": "lewisxhe",
-      "name": "SensorLib",
-      "version": "0.3.1"
-    },
-    {
-      "name": "ArduinoJson",
-      "version": "7.4.3"
-    }
+  }
   ],
   "examples": ["examples/*/*.ino"],
   "frameworks": ["arduino"],
