@@ -29,8 +29,7 @@
       "src/*",
       "examples/*"
     ]
-  }
-  ],
+  },
   "examples": ["examples/*/*.ino"],
   "frameworks": ["arduino"],
   "platforms": "espressif32",
