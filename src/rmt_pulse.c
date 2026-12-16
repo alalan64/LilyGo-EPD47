@@ -5,13 +5,13 @@
 
 #include "rmt_pulse.h"
 
-#if ESP_IDF_VERSION_MAJOR >= 5 // IDF 5+ — new RMT TX driver (driver_ng)
+//#if ESP_IDF_VERSION_MAJOR >= 5 // IDF 5+ — new RMT TX driver (driver_ng)
 #include <driver/rmt_tx.h>
 #include <driver/rmt_encoder.h>
 #include <freertos/FreeRTOS.h>  // portMAX_DELAY
-#else
-#include <driver/rmt.h>
-#endif
+//#else
+//#include <driver/rmt.h>
+//#endif
 
 #include <esp_log.h>
 
